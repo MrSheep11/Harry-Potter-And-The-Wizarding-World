@@ -4,7 +4,7 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "The Spell Wheel is how you activate any spell in the Wizarding World. There are 7 pages, each with 4 slots (28 slots total). The controls are simple. "
+      "contents": "The Spell Wheel is how you activate any spell in the Wizarding World. There are 7 pages, each with 4 slots (28 slots total). The controls are simple: "
     },
     {
       "type": "minecraft:plain_message",

@@ -9,11 +9,11 @@
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "You can choose any wand core and any overworld STRIPPED WOOD (specifically. EX: stripped_oak_wood). Then throw your items onto a Wand Crafting Table"
+      "contents": "You can choose any wand core and any overworld wood or stripped wood. Then throw your items onto a Wand Crafting Table"
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "All recipes can be found in the Field Guide book provided, or in the Crafting Table Recipe Book"
+      "contents": "All recipes can be found in the Field Guide book provided, or in the game's Crafting Table Recipe Book"
     },
     {
       "type": "minecraft:plain_message",

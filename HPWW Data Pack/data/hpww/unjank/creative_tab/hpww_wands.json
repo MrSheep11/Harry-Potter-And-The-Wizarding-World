@@ -1,0 +1,62 @@
+{
+  "title": "The Wizarding World | Wands",
+  "icon": {
+  "id": "minecraft:structure_block",
+  "components": {
+    "minecraft:item_model": "wands:oak_wand"
+  }
+},
+  "items": [
+    { "type": "unjank:loot", "loot": "hpww:wands/oak_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/oak_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/oak_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/spruce_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/spruce_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/spruce_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/birch_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/birch_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/birch_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/jungle_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/jungle_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/jungle_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/acacia_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/acacia_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/acacia_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/dark_oak_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/dark_oak_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/dark_oak_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/mangrove_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/mangrove_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/mangrove_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/cherry_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/cherry_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/cherry_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/pale_oak_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/pale_oak_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/pale_oak_log/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/poplar_log/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/poplar_log/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/poplar_log/unicorn_hair" },
+    
+    { "type": "unjank:loot", "loot": "hpww:wands/bamboo_block/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/bamboo_block/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/bamboo_block/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/crimson_stem/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/crimson_stem/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/crimson_stem/unicorn_hair" },
+
+    { "type": "unjank:loot", "loot": "hpww:wands/warped_stem/dragon_heartstring" },
+    { "type": "unjank:loot", "loot": "hpww:wands/warped_stem/phoenix_feather" },
+    { "type": "unjank:loot", "loot": "hpww:wands/warped_stem/unicorn_hair" }
+  ]
+}

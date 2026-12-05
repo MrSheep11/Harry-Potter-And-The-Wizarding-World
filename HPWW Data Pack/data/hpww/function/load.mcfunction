@@ -54,6 +54,9 @@ execute as @a unless score @s new_player_storage matches 1 run scoreboard player
     scoreboard objectives add unicorn_hair dummy
     scoreboard objectives add dragon_heartstring dummy
     scoreboard objectives add phoenix_feather dummy
+
+
+    scoreboard objectives add hpww.wand_crafting.ready dummy
   
 
 #Spell Wheel

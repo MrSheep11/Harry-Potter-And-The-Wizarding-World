@@ -4,12 +4,12 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "The Field Guide is most plainly, Your guide through the Wizarding World. Here, You can bind spells to the spell wheel, complete quests, and even unlock new abilities.",
+      "contents": "The Field Guide is your guide through the Wizarding World. Here, You can bind spells to the spell wheel, complete quests, and even unlock new abilities.",
       "width": 300
     },
     {
       "type": "minecraft:plain_message",
-      "contents": "As of beta 4, the only page that is complete is the Spell Wheel page and Settings Page, The top most right Icon. There, you can customize the spell wheel to your preference. (You need a wand before you can start customizing)",
+      "contents": "As of beta 4.1, the only page that is complete is the Spell Wheel page and Settings Page, The top most right Icon. There, you can customize the spell wheel to your preference. (You need a wand before you can start customizing)",
       "width": 300
     },
     {

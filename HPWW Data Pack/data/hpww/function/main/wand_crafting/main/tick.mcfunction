@@ -1,0 +1,1 @@
+execute as @e[type=marker, tag=wand_crafting_table_detector] at @s run function hpww:main/wand_crafting/main/pass_core_and_wood

@@ -4,7 +4,7 @@
   "body": [
     {
       "type": "minecraft:plain_message",
-      "contents": "Click on the link below to visit the modrinth page. There scroll down to the Features Section, the click on Crafting. You will then find everything you need to know about crafting."
+      "contents": "Click on the link below to visit the modrinth page. There scroll down to the Features Section, then click on Crafting. You will then find everything you need to know about crafting."
     },
     {
       "type": "minecraft:plain_message",

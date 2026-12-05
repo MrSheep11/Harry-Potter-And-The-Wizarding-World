@@ -1,0 +1,99 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "wand": true,
+                  "wand_wood": "jungle",
+                  "wand_core": "phoenix_feather"
+                },
+                "minecraft:enchantment_glint_override": false,
+                "minecraft:attack_animation": {
+                  "type": "stab",
+                  "duration": 20
+                },
+                "minecraft:interact_animation": {
+                  "type": "stab",
+                  "duration": 20
+                },
+                "minecraft:use_effects": {
+                  "can_sprint": true,
+                  "speed_multiplier": 1
+                },
+                "minecraft:consumable": {
+                  "animation": "none",
+                  "consume_seconds": 1000000000
+                },
+                "minecraft:enchantments": {
+                  "hpww:page_left_click": 1
+                },
+                "minecraft:piercing_weapon": {},
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "minecraft:enchantments"
+                  ]
+                },
+                "minecraft:rarity": "rare",
+                "minecraft:item_model": "wands:jungle_wand",
+                "minecraft:custom_name": {
+                  "text": "Jungle Wand",
+                  "color": "white",
+                  "bold": false,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  [
+                    {
+                      "text": "Wood Type: ",
+                      "color": "gray",
+                      "bold": false,
+                      "italic": false
+                    },
+                    {
+                      "text": "Jungle",
+                      "color": "#c29574",
+                      "bold": false,
+                      "italic": false
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Wand Core: ",
+                      "color": "gray",
+                      "bold": false,
+                      "italic": false
+                    },
+                    {
+                      "text": "Phoenix Feather",
+                      "color": "#fb731f",
+                      "bold": false,
+                      "italic": false
+                    }
+                  ],
+                  [
+                    {
+                      "text": "\uEA1A",
+                      "color": "white",
+                      "bold": false,
+                      "italic": false,
+                      "font": "hpww:custom_glyphs",
+                      "shadow_color": 0
+                    }
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

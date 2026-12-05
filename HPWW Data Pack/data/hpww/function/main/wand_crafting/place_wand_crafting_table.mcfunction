@@ -14,4 +14,4 @@ execute if entity @a[tag=hpww.placed_item_frame,distance=..10,limit=1,sort=neare
 tag @n[type=item_display,tag=hpww.new_wand_crafting_table_block,distance=..2] remove hpww.new_wand_crafting_table_block
 
 
-summon armor_stand ~ ~1 ~ { Invisible:true, Invulnerable:true, Small: true, Tags:[wand_crafting_table_detector]}
+summon marker ~ ~1 ~ {Tags:[wand_crafting_table_detector]}
