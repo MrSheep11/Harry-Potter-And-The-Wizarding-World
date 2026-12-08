@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "#hpww:spell_trail_ignored"
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "minecraft:armor_stand",
+        "nbt": "{Small:1b}"
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_type": "minecraft:armor_stand",
+        "nbt": "{Marker:1b}"
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type_specific/player": {
+          "gamemode": [
+            "spectator"
+          ]
+        }
+      }
+    }
+  ]
+}

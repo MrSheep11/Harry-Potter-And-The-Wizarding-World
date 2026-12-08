@@ -1,5 +1,5 @@
 # Global spell definitions used by the spell wheel and cooldown API.
-# To add a cooldown spell: add its definition here, then add one line in tick/registry.mcfunction and icons/force_refresh_all_icons.mcfunction. and at the bottom of tick/player.mcfunction add a 'unless data storage pdb:main in.cooldowns.urspellname' and in tick/probe. `display_name` controls the Field Guide interaction name.
+# New spells only need a definition here and calls to the public cooldown helpers.
 
 #Blank
 data modify storage hpww:gobal_spell_data blank set value {Spell:"blank",display_name:"Blank",icon_font:"custom_glyphs",Current_Key:"E101",Keys:{Active:"E101",Selected:"E101",Cooldown:{D_1:"E101",D_2:"E101",D_3:"E101",D_4:"E101",D_5:"E101",D_6:"E101",D_7:"E101",D_8:"E101",D_9:"E101",D_10:"E101",D_11:"E101",D_12:"E101",D_13:"E101",D_14:"E101",D_15:"E101",D_16:"E101",D_17:"E101",D_18:"E101",D_19:"E101",D_20:"E101",D_21:"E101",D_22:"E101",D_23:"E101",D_24:"E101",D_25:"E101",D_26:"E101"}}}

@@ -1,6 +1,3 @@
-kill @n[type=armor_stand, tag=protego_block_target, distance=0..3.5]
-tag @e[type=armor_stand, tag=protego_block_target, distance=0..3.5] remove protego_block_target
-
 playsound minecraft:entity.breeze.death master @a[distance=0..10] ~ ~ ~ 3
 
 scoreboard players set @s protego_activated 0

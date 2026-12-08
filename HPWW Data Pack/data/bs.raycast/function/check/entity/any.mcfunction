@@ -22,7 +22,8 @@ function #bs.hitbox:get_entity
 execute store result score #w bs.ctx run data get storage bs:out hitbox.width 5000
 execute store result score #h bs.ctx run data get storage bs:out hitbox.height 5000
 execute store result score #d bs.ctx run data get storage bs:out hitbox.depth 5000
-execute unless score #w bs.ctx matches 1.. unless score #h bs.ctx matches 1.. unless score #d bs.ctx matches 1.. run return 0
+# HPWW: A checked entity with no current hitbox must not retain an ID from a previous ray.
+execute unless score #w bs.ctx matches 1.. unless score #h bs.ctx matches 1.. unless score #d bs.ctx matches 1.. run return run scoreboard players reset @s bs.raycast.id
 execute store result score #s bs.ctx run data get storage bs:out hitbox.scale 1000
 scoreboard players operation #w bs.ctx *= #s bs.ctx
 scoreboard players operation #h bs.ctx *= #s bs.ctx

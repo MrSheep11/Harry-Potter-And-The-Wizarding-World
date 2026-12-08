@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#hpww:excluded_checked_entities",
+    "minecraft:area_effect_cloud",
+    "minecraft:experience_orb",
+    "minecraft:item",
+    "minecraft:block_display",
+    "minecraft:item_display",
+    "minecraft:text_display"
+  ]
+}

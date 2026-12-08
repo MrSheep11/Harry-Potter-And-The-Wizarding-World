@@ -1,1 +1,1 @@
-execute as @a if score @s spell_uuid_0 = @e[type=armor_stand,tag=basic_cast_hit_source,limit=1] spell_uuid_0 if score @s spell_uuid_1 = @e[type=armor_stand,tag=basic_cast_hit_source,limit=1] spell_uuid_1 if score @s spell_uuid_2 = @e[type=armor_stand,tag=basic_cast_hit_source,limit=1] spell_uuid_2 if score @s spell_uuid_3 = @e[type=armor_stand,tag=basic_cast_hit_source,limit=1] spell_uuid_3 at @s run function hpww:main/spells/function/basic_cast/hit_sfx
+$execute as $(owner) if entity @s[type=minecraft:player] at @s run function hpww:main/spells/function/basic_cast/hit_sfx

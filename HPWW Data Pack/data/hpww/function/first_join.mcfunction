@@ -16,8 +16,6 @@ scoreboard players set #fake_player_zero_number number_0 0
 scoreboard players set @s protego_spell_wheel_value 4
 scoreboard players set #-1 spacefont -1
 scoreboard players set @s cooldown_api 0
-scoreboard players set @s cooldown_api_active 1
-scoreboard players set @s cooldown_api_probe 1
 scoreboard players set @s lumos_activated 0
 scoreboard players set @s SelectedSlot_icon 0
 scoreboard players set @s number_0 0

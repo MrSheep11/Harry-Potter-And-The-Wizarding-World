@@ -1,3 +1,6 @@
+# Advance gameplay cooldowns before any spell input or HUD draws.
+function hpww:main/spells/function/api/spell_cooldown/tick
+
 #targeting API
 execute as @a at @s run function hpww:main/spells/function/lumos/tick
 
@@ -9,7 +12,7 @@ execute as @a at @s run function hpww:main/spells/function/lumos/tick
     execute as @e[type=minecraft:interaction,tag=hpww.wand_crafting_table.block.interaction] at @s if data entity @s attack.player run function hpww:main/wand_crafting/break_on_click
 
 
-#these three, prtotego #drop prevention, #Draw Spell Wheel, And Spell Wheel SFX have to be in this order
+# Protego must see the dropped wand before maintenance replaces it.
         #protego
         execute as @a[scores={SpellWheelStatus=1}] at @s run function hpww:main/spells/function/protego/q_input
 
@@ -18,13 +21,12 @@ execute as @a at @s run function hpww:main/spells/function/lumos/tick
         execute as @a[scores={SpellWheelStatus=1,spell_wheel_maintenance_timer=0}] at @s run function hpww:main/spellwheel/wheel/function/maintenance
 
 
-#Draw Spellwheel
+# Sync the held page before drawing so a flip cannot render the previous page.
+        execute as @a[scores={SpellWheelStatus=1}] run function hpww:main/spellwheel/wheel/function/sfx/change_page
+        execute as @a[scores={SpellWheelStatus=1,spell_wheel_display_timer=1..}] run scoreboard players remove @s spell_wheel_display_timer 1
         execute as @a[scores={SpellWheelStatus=1,spell_wheel_display_dirty=1..}] run function hpww:main/spellwheel/wheel/function/display/start
         execute as @a[scores={SpellWheelStatus=1,spell_wheel_display_dirty=0,spell_wheel_display_timer=0}] run function hpww:main/spellwheel/wheel/function/display/start
 
-#Spell Wheel SFX
-        execute as @a[scores={SpellWheelStatus=1}] at @s run function hpww:main/spellwheel/wheel/function/sfx/change_page
-        execute as @a[scores={SpellWheelStatus=1,spell_wheel_display_timer=1..}] run scoreboard players remove @s spell_wheel_display_timer 1
         execute as @a[scores={SpellWheelStatus=1,spell_wheel_maintenance_timer=1..}] run scoreboard players remove @s spell_wheel_maintenance_timer 1
 
 
@@ -35,17 +37,13 @@ execute as @a at @s run function hpww:main/spells/function/lumos/tick
 
 
 
-#Spell API
-    function hpww:main/spells/function/api/spell_cooldown/tick
+# Protego's shield and hit animation tick only while actually playing.
+    execute as @a[scores={protego_activated=1..}] at @s run function hpww:main/spells/function/protego/tick
+    execute as @a[scores={protego_block_timer=1..}] at @s run function hpww:main/spells/function/protego/block_tick
     function hpww:main/spells/function/expelliarmus/function/disarmed_wand/tick
 
 
     function hpww:main/spellwheel/wheel/function/remove_extra_wands
-
-#Refresh cached page data only when it has been dirtied.
-    execute as @a[scores={SpellWheelStatus=1,spell_wheel_cache_dirty=1..}] run function hpww:main/spellwheel/wheel/function/cache/refresh_if_dirty
-
-
 
     execute as @a[scores={SpellWheelStatus=1}] run function hpww:main/spellwheel/wheel/function/display/item_wheel/tick
 

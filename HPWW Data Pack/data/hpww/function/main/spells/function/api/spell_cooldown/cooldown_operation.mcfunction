@@ -1,40 +1,22 @@
-$data modify storage hpww:cooldown_api args set value {spell:"$(spell)",operation:"$(operation)",value:$(value)}
-scoreboard players set @s cooldown_api_active 1
-
-scoreboard players set #scaled cooldown_api 0
-scoreboard players set #seconds cooldown_api 0
-scoreboard players set #ticks cooldown_api 0
-scoreboard players set #remaining cooldown_api 0
-scoreboard players set #duration cooldown_api 0
-execute store result score #scaled cooldown_api run data get storage hpww:cooldown_api args.value 1000
-scoreboard players operation #seconds cooldown_api = #scaled cooldown_api
-scoreboard players add #seconds cooldown_api 999
-scoreboard players operation #seconds cooldown_api /= #1000 cooldown_api
-scoreboard players operation #ticks cooldown_api = #seconds cooldown_api
-scoreboard players operation #ticks cooldown_api *= #20 cooldown_api
-
-data remove storage pdb:main in
-data remove storage pdb:main out
-function pdb:get_me_cached
-data modify storage pdb:main in set from storage pdb:main out
-
-$execute unless data storage pdb:main in.cooldowns.$(spell) run data modify storage pdb:main in.cooldowns.$(spell) set value {remaining:0,duration:0,stage:-99,paused:0,pause_timer:0,selected:0,selected_timer:0}
-$execute store result score #remaining cooldown_api run data get storage pdb:main in.cooldowns.$(spell).remaining 1
-$execute store result score #duration cooldown_api run data get storage pdb:main in.cooldowns.$(spell).duration 1
-
-execute if data storage hpww:cooldown_api args{operation:"addition"} run scoreboard players operation #remaining cooldown_api += #ticks cooldown_api
-execute if data storage hpww:cooldown_api args{operation:"subtraction"} run scoreboard players operation #remaining cooldown_api -= #ticks cooldown_api
-execute if score #remaining cooldown_api matches ..0 run scoreboard players set #remaining cooldown_api 0
-execute if score #duration cooldown_api matches ..0 run scoreboard players operation #duration cooldown_api = #remaining cooldown_api
-
-$execute store result storage pdb:main in.cooldowns.$(spell).remaining int 1 run scoreboard players get #remaining cooldown_api
-$execute store result storage pdb:main in.cooldowns.$(spell).duration int 1 run scoreboard players get #duration cooldown_api
-$data modify storage pdb:main in.cooldowns.$(spell).selected set value 0
-$data modify storage pdb:main in.cooldowns.$(spell).selected_timer set value 0
-$data modify storage pdb:main in.cooldowns.$(spell).stage set value -99
-
-scoreboard players set #cooldown_api_changed cooldown_api 1
-scoreboard players set #cooldown_icon_changed cooldown_api 0
-$function hpww:main/spells/function/api/spell_cooldown/icons/refresh_spell_icon_loaded {spell:"$(spell)"}
-function pdb:save_me
-execute if score #cooldown_icon_changed cooldown_api matches 1.. run function hpww:main/spellwheel/wheel/function/cache/queue_refresh
+execute unless entity @s[type=minecraft:player] run return fail
+$execute unless data storage hpww:gobal_spell_data "$(spell)".Keys run return fail
+$data modify storage hpww:cooldown_api args set value {operation:"$(operation)",amount:$(value)}
+execute unless data storage hpww:cooldown_api args{operation:"addition"} unless data storage hpww:cooldown_api args{operation:"subtraction"} run return fail
+$data modify storage hpww:cooldown_api context set value {spell:"$(spell)"}
+function hpww:main/spells/function/api/spell_cooldown/state/context
+function hpww:main/spells/function/api/spell_cooldown/state/select_or_create with storage hpww:cooldown_api context
+function hpww:main/spells/function/api/spell_cooldown/state/remaining
+scoreboard players operation #cd.left cooldown_api > #0 cooldown_api
+execute store result score #cd.duration cooldown_api run data get storage hpww:cooldown_api work.entry.duration
+execute if score #cd.left cooldown_api matches 0 run scoreboard players set #cd.duration cooldown_api 0
+function hpww:main/spells/function/api/spell_cooldown/state/round_amount
+execute if data storage hpww:cooldown_api args{operation:"subtraction"} run scoreboard players operation #cd.amount cooldown_api *= #-1 cooldown_api
+scoreboard players operation #cd.left cooldown_api += #cd.amount cooldown_api
+scoreboard players operation #cd.left cooldown_api > #0 cooldown_api
+scoreboard players operation #cd.left cooldown_api < #max_ticks cooldown_api
+execute if score #cd.duration cooldown_api matches ..0 store result storage hpww:cooldown_api work.entry.duration int 1 run scoreboard players get #cd.left cooldown_api
+data remove storage hpww:cooldown_api work.entry.selection
+function hpww:main/spells/function/api/spell_cooldown/state/stamp
+function hpww:main/spells/function/api/spell_cooldown/state/commit with storage hpww:cooldown_api context
+function hpww:main/spells/function/api/spell_cooldown/state/mark_display
+return 1

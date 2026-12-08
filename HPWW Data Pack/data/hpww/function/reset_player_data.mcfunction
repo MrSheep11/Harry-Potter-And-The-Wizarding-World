@@ -1,3 +1,4 @@
+execute if entity @s[type=minecraft:player] run function hpww:main/spells/function/api/spell_cooldown/state/reset_player
 scoreboard players set @s HasPreset 0
 scoreboard players set @s new_player_storage 0
 scoreboard players set @s spell_wheel_cache_dirty 1

@@ -152,15 +152,7 @@ advancement revoke @a only hpww:pages/rc_cooldown
     
 
 #Spell API
-    scoreboard objectives add cooldown_api dummy
-    scoreboard objectives add cooldown_api_active dummy
-    scoreboard objectives add cooldown_api_probe dummy
-    scoreboard players set @a cooldown_api_active 1
-    scoreboard players set @a cooldown_api_probe 1
-    scoreboard players set #20 cooldown_api 20
-    scoreboard players set #26 cooldown_api 26
-    scoreboard players set #27 cooldown_api 27
-    scoreboard players set #1000 cooldown_api 1000
+    function hpww:main/spells/function/api/spell_cooldown/load
 
 #Spell Visuals
     scoreboard objectives add protego_spell_wheel_value dummy
@@ -240,17 +232,7 @@ execute as @a run function aj:protego/remove/entities
 scoreboard objectives add spell_wheel_attack_mode dummy
 scoreboard players set @a spell_wheel_attack_mode 0
 
-scoreboard objectives add spell_trail_life_ticks dummy
-scoreboard objectives add spell_trail_schedule dummy
-scoreboard objectives add spell_trail_motion dummy
-scoreboard objectives add spell_trail_speed dummy
-scoreboard players set #-1 spell_trail_motion -1
-scoreboard players set #speed_scale spell_trail_motion 1000
-scoreboard players set #max_step spell_trail_motion 100
-scoreboard players set #half_step spell_trail_motion 50
-scoreboard players set #2 spell_trail_motion 2
-scoreboard players set #cleanup_timer spell_trail_schedule 0
-scoreboard players set #default spell_trail_speed 1000
+function hpww:main/spells/function/api/spell_trails/private/load
 
 
 

@@ -1,10 +1,2 @@
-$data modify storage hpww:cooldown_api current set value {spell:"$(spell)"}
-
-scoreboard players set @s cooldown_api 0
-scoreboard players set #remaining cooldown_api 0
-
-$execute store result score #remaining cooldown_api run data get storage pdb:main in.cooldowns.$(spell).remaining 1
-
-execute if score #remaining cooldown_api matches 1.. run scoreboard players operation @s cooldown_api = #remaining cooldown_api
-execute if score #remaining cooldown_api matches 1.. run scoreboard players add @s cooldown_api 19
-execute if score #remaining cooldown_api matches 1.. run scoreboard players operation @s cooldown_api /= #20 cooldown_api
+# Compatibility alias. No PDB caller state is required anymore.
+$return run function hpww:main/spells/function/api/spell_cooldown/read_cooldown {spell:"$(spell)"}
