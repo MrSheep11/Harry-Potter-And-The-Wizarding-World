@@ -44,7 +44,7 @@
                 "minecraft:rarity": "rare",
                 "minecraft:item_model": "wands:warped_wand",
                 "minecraft:custom_name": {
-                  "text": "warped Wand",
+                  "text": "Warped Wand",
                   "color": "white",
                   "bold": false,
                   "italic": false
