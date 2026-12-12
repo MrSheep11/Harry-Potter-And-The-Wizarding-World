@@ -1,0 +1,46 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "item",
+              "name": "egg",
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "bottom": "false"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ],
+              "functions": [
+                {
+                  "tag": "{shape:[[0.0d,0.0d,0.0d,2.0d,16.0d,2.0d],[0.0d,0.0d,14.0d,2.0d,16.0d,16.0d],[0.0d,14.0d,2.0d,16.0d,16.0d,16.0d],[2.0d,14.0d,0.0d,16.0d,16.0d,16.0d],[14.0d,0.0d,0.0d,16.0d,16.0d,2.0d],[14.0d,0.0d,14.0d,16.0d,16.0d,16.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "egg",
+              "functions": [
+                {
+                  "tag": "{shape:[[0.0d,0.0d,0.0d,2.0d,16.0d,2.0d],[0.0d,0.0d,2.0d,16.0d,2.0d,16.0d],[0.0d,2.0d,14.0d,2.0d,16.0d,16.0d],[0.0d,14.0d,2.0d,16.0d,16.0d,16.0d],[2.0d,0.0d,0.0d,16.0d,2.0d,16.0d],[2.0d,14.0d,0.0d,16.0d,16.0d,16.0d],[14.0d,2.0d,0.0d,16.0d,16.0d,2.0d],[14.0d,2.0d,14.0d,16.0d,16.0d,16.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

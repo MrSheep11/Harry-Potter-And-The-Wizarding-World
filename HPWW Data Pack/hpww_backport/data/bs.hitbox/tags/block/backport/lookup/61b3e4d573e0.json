@@ -1,0 +1,18 @@
+{
+  "replace": true,
+  "values": [
+    "pitcher_crop",
+    "pointed_dripstone",
+    "scaffolding",
+    "sea_pickle",
+    "small_amethyst_bud",
+    "sniffer_egg",
+    "snow",
+    "stonecutter",
+    {
+      "id": "sulfur_spike",
+      "required": false
+    },
+    "turtle_egg"
+  ]
+}

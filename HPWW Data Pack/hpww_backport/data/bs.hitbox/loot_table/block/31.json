@@ -1,0 +1,90 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "item",
+              "name": "egg",
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "facing": "west"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ],
+              "functions": [
+                {
+                  "tag": "{shape:[[0.0d,0.0d,6.0d,10.0d,10.0d,10.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "egg",
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "facing": "east"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ],
+              "functions": [
+                {
+                  "tag": "{shape:[[6.0d,0.0d,6.0d,16.0d,10.0d,10.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "egg",
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "facing": "south"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ],
+              "functions": [
+                {
+                  "tag": "{shape:[[6.0d,0.0d,6.0d,10.0d,10.0d,16.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "egg",
+              "functions": [
+                {
+                  "tag": "{shape:[[6.0d,0.0d,0.0d,10.0d,10.0d,10.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

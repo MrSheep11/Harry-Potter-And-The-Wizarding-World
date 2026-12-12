@@ -1,0 +1,46 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "item",
+              "name": "egg",
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "powered": "true"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ],
+              "functions": [
+                {
+                  "tag": "{shape:[[1.0d,0.0d,1.0d,15.0d,0.5d,15.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            },
+            {
+              "type": "item",
+              "name": "egg",
+              "functions": [
+                {
+                  "tag": "{shape:[[1.0d,0.0d,1.0d,15.0d,1.0d,15.0d]]}",
+                  "function": "set_custom_data"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "replace": true,
+  "values": [
+    "nether_sprouts",
+    "nether_wart",
+    "pale_hanging_moss",
+    "pale_moss_carpet",
+    "piglin_head",
+    "piglin_wall_head",
+    "pink_petals",
+    "piston",
+    "piston_head",
+    "pitcher_crop",
+    "pointed_dripstone",
+    "rail",
+    "redstone_wire",
+    "scaffolding",
+    "sea_pickle",
+    "short_dry_grass",
+    "small_amethyst_bud",
+    "sniffer_egg",
+    "snow",
+    "spore_blossom",
+    "sticky_piston",
+    "sugar_cane",
+    {
+      "id": "sulfur_spike",
+      "required": false
+    },
+    "sweet_berry_bush",
+    "tall_seagrass",
+    "torchflower_crop",
+    "tripwire",
+    "tripwire_hook",
+    "turtle_egg",
+    "twisting_vines",
+    "vine",
+    "weeping_vines",
+    "wheat",
+    "wildflowers"
+  ]
+}

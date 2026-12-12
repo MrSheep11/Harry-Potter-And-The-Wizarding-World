@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_block",
+          "functions": [
+            {
+              "components": {
+                "consumable": {
+                  "consume_seconds": 1000000000
+                },
+                "item_model": "hpww:mail",
+                "item_name": {
+                  "color": "white",
+                  "text": "Welcome To The Wizarding World"
+                }
+              },
+              "function": "minecraft:set_components"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

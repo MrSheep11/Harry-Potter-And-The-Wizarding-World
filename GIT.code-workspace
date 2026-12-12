@@ -13,6 +13,7 @@
 		],
 		"mc-dp-icons.crownedTickFunctionsNames": [
 			"function/tick"
-		]
+		],
+		"workbench.iconTheme": "mc-dp-icons"
 	}
 }

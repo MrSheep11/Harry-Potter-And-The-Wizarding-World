@@ -1,0 +1,26 @@
+{
+  "replace": true,
+  "values": [
+    "allium",
+    "amethyst_cluster",
+    "azure_bluet",
+    "blue_orchid",
+    "closed_eyeblossom",
+    "cornflower",
+    "dandelion",
+    {
+      "id": "golden_dandelion",
+      "required": false
+    },
+    "lily_of_the_valley",
+    "open_eyeblossom",
+    "orange_tulip",
+    "oxeye_daisy",
+    "pink_tulip",
+    "poppy",
+    "red_tulip",
+    "torchflower",
+    "white_tulip",
+    "wither_rose"
+  ]
+}

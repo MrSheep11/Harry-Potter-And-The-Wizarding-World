@@ -1,20 +1,149 @@
 {
-	"pack": {
-		"description": [
-			{
-				"text": "HPWW Resource And Data pack. ",
-				"color": "#d18ce6",
-				"bold": false,
-				"italic": false
-			},
-			{
-				"text": "by MrSheep",
-				"color": "gold",
-				"bold": true,
-				"italic": false
-			}
-		],
-		"min_format": 97,
-		"max_format": 97
-	}
+  "pack": {
+    "description": [
+      "",
+      {
+        "color": "#FFCA50",
+        "text": "H"
+      },
+      {
+        "color": "#FEC956",
+        "text": "a"
+      },
+      {
+        "color": "#FEC85C",
+        "text": "r"
+      },
+      {
+        "color": "#FDC662",
+        "text": "r"
+      },
+      {
+        "color": "#FCC568",
+        "text": "y "
+      },
+      {
+        "color": "#FBC374",
+        "text": "P"
+      },
+      {
+        "color": "#FAC27A",
+        "text": "o"
+      },
+      {
+        "color": "#FAC180",
+        "text": "t"
+      },
+      {
+        "color": "#F9BF86",
+        "text": "t"
+      },
+      {
+        "color": "#F8BE8C",
+        "text": "e"
+      },
+      {
+        "color": "#F8BD92",
+        "text": "r"
+      },
+      {
+        "color": "#F7BC98",
+        "text": " \u26a1 "
+      },
+      {
+        "color": "#F5B8AB",
+        "text": "W"
+      },
+      {
+        "color": "#F5B7B1",
+        "text": "i"
+      },
+      {
+        "color": "#F4B6B7",
+        "text": "z"
+      },
+      {
+        "color": "#F3B5BD",
+        "text": "a"
+      },
+      {
+        "color": "#F3B4C3",
+        "text": "r"
+      },
+      {
+        "color": "#F2B3C9",
+        "text": "d"
+      },
+      {
+        "color": "#F1B1CF",
+        "text": "i"
+      },
+      {
+        "color": "#F1B0D5",
+        "text": "n"
+      },
+      {
+        "color": "#F0AFDB",
+        "text": "g "
+      },
+      {
+        "color": "#EFADE7",
+        "text": "W"
+      },
+      {
+        "color": "#EEACED",
+        "text": "o"
+      },
+      {
+        "color": "#EDAAF3",
+        "text": "r"
+      },
+      {
+        "color": "#EDA9F9",
+        "text": "l"
+      },
+      {
+        "color": "#ECA8FF",
+        "text": "d\n"
+      },
+      {
+        "color": "gray",
+        "text": "MrSh3ep"
+      }
+    ],
+    "min_format": [
+      75,
+      0
+    ],
+    "max_format": [
+      104,
+      0
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "hpww_backport",
+        "min_format": [
+          75,
+          0
+        ],
+        "max_format": [
+          88,
+          0
+        ]
+      },
+      {
+        "directory": "hpww_26_3",
+        "min_format": [
+          97,
+          1
+        ],
+        "max_format": [
+          97,
+          1
+        ]
+      }
+    ]
+  }
 }

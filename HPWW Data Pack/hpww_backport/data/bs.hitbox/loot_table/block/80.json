@@ -1,0 +1,3966 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "alternatives",
+              "children": [
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "none"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "low"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "predicate": {
+                        "block": {
+                          "state": {
+                            "east": "low"
+                          }
+                        }
+                      },
+                      "condition": "location_check"
+                    }
+                  ]
+                },
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "none"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "tall"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "predicate": {
+                        "block": {
+                          "state": {
+                            "east": "none"
+                          }
+                        }
+                      },
+                      "condition": "location_check"
+                    }
+                  ]
+                },
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "tall"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[0.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "none"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,1.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,1.0d,16.0d],[1.0d,1.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,1.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "conditions": [
+                {
+                  "predicate": {
+                    "block": {
+                      "state": {
+                        "bottom": "true"
+                      }
+                    }
+                  },
+                  "condition": "location_check"
+                }
+              ]
+            },
+            {
+              "type": "alternatives",
+              "children": [
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "none"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "low"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "predicate": {
+                        "block": {
+                          "state": {
+                            "east": "low"
+                          }
+                        }
+                      },
+                      "condition": "location_check"
+                    }
+                  ]
+                },
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "tall"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "none"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "predicate": {
+                        "block": {
+                          "state": {
+                            "east": "none"
+                          }
+                        }
+                      },
+                      "condition": "location_check"
+                    }
+                  ]
+                },
+                {
+                  "type": "alternatives",
+                  "children": [
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,16.0d,16.0d],[1.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "tall"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[0.0d,10.0d,15.0d,16.0d,16.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "tall"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[1.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,1.0d,1.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "conditions": [
+                        {
+                          "predicate": {
+                            "block": {
+                              "state": {
+                                "west": "low"
+                              }
+                            }
+                          },
+                          "condition": "location_check"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "alternatives",
+                      "children": [
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "none"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "tall"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,10.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "predicate": {
+                                "block": {
+                                  "state": {
+                                    "south": "low"
+                                  }
+                                }
+                              },
+                              "condition": "location_check"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "alternatives",
+                          "children": [
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "low"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,10.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d],[15.0d,10.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "conditions": [
+                                {
+                                  "predicate": {
+                                    "block": {
+                                      "state": {
+                                        "north": "none"
+                                      }
+                                    }
+                                  },
+                                  "condition": "location_check"
+                                }
+                              ],
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,0.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "item",
+                              "name": "egg",
+                              "functions": [
+                                {
+                                  "tag": "{shape:[[0.0d,0.0d,0.0d,16.0d,16.0d,1.0d],[0.0d,0.0d,15.0d,16.0d,16.0d,16.0d],[15.0d,0.0d,1.0d,16.0d,16.0d,16.0d]]}",
+                                  "function": "set_custom_data"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
