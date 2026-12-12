@@ -1,7 +1,9 @@
 #version 330
 #extension GL_ARB_separate_shader_objects : require
 
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#include <hpww:text_pipeline.glsl>
+
+#ifdef HPWW_TEXT_LIT
 #include <minecraft:fog.glsl>
 #include <minecraft:sample_lightmap.glsl>
 #endif
@@ -12,11 +14,11 @@
 layout(location = 0) in vec3 Position;
 layout(location = 1) in vec4 Color;
 layout(location = 2) in vec2 UV0;
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#ifdef HPWW_TEXT_LIT
 layout(location = 3) in ivec2 UV2;
 #endif
 
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#ifdef HPWW_TEXT_LIT
 uniform sampler2D Sampler2;
 layout(location = 0) out float sphericalVertexDistance;
 layout(location = 1) out float cylindricalVertexDistance;
@@ -36,7 +38,7 @@ void main() {
     vec4 hpwwViewPosition = ModelViewMat * vec4(Position, 1.0);
     hpwwGuiMarker = 0.0;
     hpwwGuiLocalOffset = vec2(0.0);
-#ifndef AFFECTED_BY_FOG_AND_LIGHT
+#ifdef HPWW_TEXT_GUI
     HpwwGuiSlot hpwwSlot = hpwwGuiDecodeSlot(Color);
     if (abs(ProjMat[3][3] - 1.0) < 0.001 && hpwwSlot.enabled) {
         hpwwViewPosition = hpwwGuiPositionForSlot(hpwwViewPosition, hpwwSlot, hpwwGuiLocalOffset);
@@ -45,7 +47,7 @@ void main() {
 #endif
     gl_Position = ProjMat * hpwwViewPosition;
 
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#ifdef HPWW_TEXT_LIT
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
     vertexColor = Color * sample_lightmap(Sampler2, UV2);

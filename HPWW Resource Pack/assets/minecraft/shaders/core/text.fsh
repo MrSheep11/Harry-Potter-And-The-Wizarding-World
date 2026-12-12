@@ -1,7 +1,9 @@
 #version 330
 #extension GL_ARB_separate_shader_objects : require
 
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#include <hpww:text_pipeline.glsl>
+
+#ifdef HPWW_TEXT_LIT
 #include <minecraft:fog.glsl>
 #endif
 
@@ -10,7 +12,7 @@
 
 uniform sampler2D Sampler0;
 
-#ifdef AFFECTED_BY_FOG_AND_LIGHT
+#ifdef HPWW_TEXT_LIT
 layout(location = 0) in float sphericalVertexDistance;
 layout(location = 1) in float cylindricalVertexDistance;
 #endif
@@ -23,11 +25,21 @@ layout(location = 0) out vec4 fragColor;
 #endif
 
 vec4 calculateFinalColor(vec4 color) {
-    #ifdef AFFECTED_BY_FOG_AND_LIGHT
-    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, FogColor);
+    // The old OIT pass expects premultiplied fog; the new pass accumulates after fog.
+    #if HPWW_TEXT_LEGACY_PIPELINE && defined(OIT_ACCUMULATE)
+    color = sampleColorForAccumulation(color);
     #endif
 
-    #ifdef OIT_ACCUMULATE
+    #ifdef HPWW_TEXT_LIT
+        #if HPWW_TEXT_LEGACY_PIPELINE && defined(OIT_ACCUMULATE)
+        vec4 fogColor = vec4(FogColor.rgb * color.a, FogColor.a);
+        #else
+        vec4 fogColor = FogColor;
+        #endif
+    color = apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
+    #endif
+
+    #if !HPWW_TEXT_LEGACY_PIPELINE && defined(OIT_ACCUMULATE)
     color = sampleColorForAccumulation(color);
     #endif
 
