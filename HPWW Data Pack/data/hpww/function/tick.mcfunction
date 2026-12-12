@@ -78,7 +78,6 @@ execute as @a[tag=new_player] run function hpww:first_join
 execute as @a[scores={basic_cast_cooldown=1..}] run scoreboard players remove @s basic_cast_cooldown 1
 
 function hpww:main/spells/function/api/spell_trails/private/tick
-function hpww:main/spells/function/lumos/light/tick
 
 
 function hpww:main/spells/function/levioso/function/tick

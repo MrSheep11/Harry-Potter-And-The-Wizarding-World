@@ -1,9 +1,0 @@
-{
-  "entity": "this",
-  "predicate": {
-    "components": {
-      "minecraft:salmon/size": "large"
-    }
-  },
-  "condition": "minecraft:entity_properties"
-}

@@ -112,7 +112,7 @@
       }
     ],
     "min_format": [
-      75,
+      104,
       0
     ],
     "max_format": [
@@ -120,30 +120,10 @@
       0
     ]
   },
-  "overlays": {
-    "entries": [
-      {
-        "directory": "hpww_backport",
-        "min_format": [
-          75,
-          0
-        ],
-        "max_format": [
-          88,
-          0
-        ]
-      },
-      {
-        "directory": "hpww_text_compat",
-        "min_format": [
-          97,
-          1
-        ],
-        "max_format": [
-          97,
-          1
-        ]
-      }
+  "sodium": {
+    "ignored_shaders": [
+      "terrain.vsh",
+      "terrain.fsh"
     ]
   }
 }

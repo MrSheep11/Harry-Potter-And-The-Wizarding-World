@@ -1,2 +1,0 @@
-// Minecraft 26.3 still uses IS_GUI and IS_SEE_THROUGH instead of AFFECTED_BY_FOG_AND_LIGHT.
-#define HPWW_TEXT_LEGACY_PIPELINE 1

@@ -1,0 +1,1 @@
+$tp $(light_uuid) ~ ~ ~
