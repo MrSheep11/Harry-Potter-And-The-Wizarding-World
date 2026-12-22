@@ -8,4 +8,4 @@ function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spel
 
 execute anchored eyes positioned ^ ^ ^ positioned ~ ~-1 ~ anchored feet run function hpww:main/spells/function/api/spell_trails/api/spell_trail_start {end_function_namespace:"hpww",end_function:"main/spells/function/expelliarmus/expelliarmus_spell_start",color_1:[0.78,0.13,0.0], color_2:[0.78,0.0,0.0], speed:2400, life_ticks:20, color:"dark_red", dynamic_light:true}
 
-execute at @s run playsound minecraft:entity.wind_charge.wind_burst master @a[distance=0..25] ~ ~ ~ 1 1.1
+execute at @s run playsound minecraft:block.dried_ghast.break master @a[distance=0..25] ~ ~ ~ 1 1.1

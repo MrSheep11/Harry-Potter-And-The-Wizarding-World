@@ -19,12 +19,13 @@ execute if score #startup_message_player startup_message matches 1 run tellraw @
   scoreboard objectives add levioso_spell_active.hit_count dummy
   scoreboard objectives add levioso_spell_active.timer_display dummy
 
-  advancement grant @a only hpww:spells/unlocked/depulso_unlocked
-  advancement grant @a only hpww:spells/unlocked/levioso_unlocked
-  advancement grant @a only hpww:spells/unlocked/expelliarmus_unlocked
-  advancement grant @a only hpww:spells/unlocked/lumos_unlocked
+advancement grant @a only hpww:spells/unlocked/depulso_unlocked
+advancement grant @a only hpww:spells/unlocked/levioso_unlocked
+advancement grant @a only hpww:spells/unlocked/expelliarmus_unlocked
+advancement grant @a only hpww:spells/unlocked/lumos_unlocked
 advancement grant @a only hpww:spells/unlocked/disillusionment_unlocked
 advancement grant @a only hpww:spells/unlocked/revelio_unlocked
+advancement grant @a only hpww:spells/unlocked/arresto_momentum_unlocked
 
 
   recipe give @a hpww:field_guide
@@ -292,3 +293,4 @@ schedule function hpww:main/diagon_alley/internal/collider/sweep 20t replace
 schedule function hpww:main/diagon_alley/internal/hints/tick 5t replace
 schedule function hpww:main/diagon_alley/internal/cleanup/loaded 20t replace
 
+scoreboard objectives add hpww.arresto_momentum.effects_life dummy

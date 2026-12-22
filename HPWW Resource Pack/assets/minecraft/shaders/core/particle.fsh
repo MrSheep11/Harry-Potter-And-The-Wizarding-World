@@ -55,15 +55,9 @@ void main() {
     #else
     fragColor = calculateFinalColor(color);
 
-    #if !CHROMA_STATIC_WORLD && CHROMA_PARTICLE_DEPTH_MASK && !defined(OIT)
-    // With Improved Transparency ON, this is the unblended opaque particle
-    // pass: alpha is metadata, while native RGB and depth stay untouched.
-    // Classic translucent particles share this shader, so disable the setting
-    // before turning Improved Transparency OFF; their alpha controls blending.
-    fragColor.a = 0.0;
-    #endif
     #ifndef OIT
-    // Dust uses the opaque particle layer; its unused alpha carries the bloom mask.
+    // Only HPWW's opaque dust uses alpha as metadata. Classic cloud and smoke
+    // share this shader and still need their real alpha for blending.
     if (dust) fragColor.a = HPWW_DUST_GLOW_TAG;
     #endif
     #endif
