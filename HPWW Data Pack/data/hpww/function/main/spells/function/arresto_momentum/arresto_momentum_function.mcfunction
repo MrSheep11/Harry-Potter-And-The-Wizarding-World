@@ -11,7 +11,7 @@ execute at @s run playsound minecraft:entity.breeze.shoot master @a[distance=0..
 
 tellraw @a[distance=0..25] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Arresto Momentum!", bold:false, italic:true, color:"#ffed87"}]
 
-execute at @s as @e[distance=0..5] run function hpww:main/spells/function/arresto_momentum/function/setup_score
+execute at @s as @a[distance=0..5] run function hpww:main/spells/function/arresto_momentum/function/setup_score
 
 execute at @s run particle cloud ~ ~ ~ 0.3 0 0.3 1 17 force @a
 playsound minecraft:entity.happy_ghast.riding master @a[distance=0..15] ~ ~ ~ 10 1

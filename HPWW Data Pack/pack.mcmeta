@@ -4,5 +4,14 @@
 
 		"min_format": [129, 0],
 		"max_format": [129, 0]
+	},
+	"overlays": {
+		"entries": [
+			{
+				"directory": "libraries",
+				"min_format": [129, 0],
+				"max_format": [129, 0]
+			}
+		]
 	}
 }
