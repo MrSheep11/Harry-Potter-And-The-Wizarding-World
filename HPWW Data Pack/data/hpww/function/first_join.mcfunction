@@ -45,17 +45,19 @@ scoreboard players set @s hpww.api.UUID_Selector 0
 scoreboard players set @s hpww.fg.spell_wheel_page.drawer_page 0
 scoreboard players set @s hpww.fg.spell_wheel_page.wheel_page 0
 
-advancement grant @a only hpww:spells/unlocked/depulso_unlocked
-advancement grant @a only hpww:spells/unlocked/levioso_unlocked
-advancement grant @a only hpww:spells/unlocked/expelliarmus_unlocked
-advancement grant @a only hpww:spells/unlocked/lumos_unlocked
-advancement grant @a only hpww:spells/unlocked/disillusionment_unlocked
-advancement grant @a only hpww:spells/unlocked/revelio_unlocked
-advancement grant @a only hpww:spells/unlocked/arresto_momentum_unlocked
+advancement grant @s only hpww:spells/unlocked/depulso_unlocked
+advancement grant @s only hpww:spells/unlocked/levioso_unlocked
+advancement grant @s only hpww:spells/unlocked/expelliarmus_unlocked
+advancement grant @s only hpww:spells/unlocked/lumos_unlocked
+advancement grant @s only hpww:spells/unlocked/disillusionment_unlocked
+advancement grant @s only hpww:spells/unlocked/revelio_unlocked
+advancement grant @s only hpww:spells/unlocked/arresto_momentum_unlocked
+
+scoreboard players set @s piertotum_locomotor.config.player_animations_enabled 1
 
 advancement revoke @s only hpww:first_join_mail
 loot give @s loot hpww:items/mail
-  recipe give @a hpww:field_guide
+  recipe give @s hpww:field_guide
 
 
 

@@ -8,9 +8,25 @@
 						"item_model": "hpww_items:field_guide"
 					}
 				}
-			} 
+			}
+		},
+		"use_invisible_item": {
+			"trigger": "using_item",
+			"conditions": {
+				"item": {
+					"components": {
+						"item_model": "wands_invisible:field_guide"
+					}
+				}
+			}
 		}
 	},
+	"requirements": [
+		[
+			"use_item",
+			"use_invisible_item"
+		]
+	],
 	"rewards": {
 		"function": "hpww:main/field_guide/gui/open"
 	}

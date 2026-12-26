@@ -1,0 +1,15 @@
+{
+  "tool": "aj-convert",
+  "version": "26.3.0",
+  "blueprint_id": "piertotum_locomotor:player_display",
+  "split": false,
+  "player_name": "MrSh3ep",
+  "offsets": {
+    "head": 0,
+    "right_arm": -1024,
+    "left_arm": -2048,
+    "torso": -3072,
+    "right_leg": -4096,
+    "left_leg": -5120
+  }
+}

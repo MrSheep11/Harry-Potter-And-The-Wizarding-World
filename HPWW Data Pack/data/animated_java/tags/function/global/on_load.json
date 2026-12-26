@@ -6,6 +6,7 @@
 		"aj:field_guide_gui/on_load",
 		"aj:hpww_alter/on_load",
 		"aj:hpww_trial_start_button/on_load",
-		"aj:protego/on_load"
+		"aj:protego/on_load",
+		"piertotum_locomotor:player_display/on_load"
 	]
 }

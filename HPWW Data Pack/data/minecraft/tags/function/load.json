@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["#load:_private/load", "animated_java:global/on_load", "hpww:load", "mcfentitymap:load", "player_motion:internal/technical/load"]
+	"values": ["animated_java:global/on_load", "hpww:load", "piertotum_locomotor:load"]
 }

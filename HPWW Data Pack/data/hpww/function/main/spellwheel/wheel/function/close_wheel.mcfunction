@@ -1,4 +1,8 @@
+execute unless score @s SpellWheelStatus matches 1 run return run advancement revoke @s only hpww:blocks/main_wand/right_click_exit_wheel_button
+function pdb:get_me_cached
+execute unless data storage pdb:main out.hotbar run return run tellraw @s {text:"No saved hotbar to restore. Your current items were left untouched.",color:"red"}
 
+execute at @s run function piertotum_locomotor:private/rig/remove
 
 function hpww:main/spellwheel/wheel/function/save_preset
 scoreboard players set @s SpellWheelStatus 0
@@ -17,9 +21,6 @@ item replace entity @s hotbar.5 with air
 item replace entity @s hotbar.6 with air
 item replace entity @s hotbar.7 with air
 item replace entity @s hotbar.8 with air
-
-data remove storage pdb:main out
-function pdb:get_me_cached
 
 execute at @s run function hpww:main/spellwheel/wheel/function/restore_hotbar_slot {slot:0}
 execute at @s run function hpww:main/spellwheel/wheel/function/restore_hotbar_slot {slot:1}

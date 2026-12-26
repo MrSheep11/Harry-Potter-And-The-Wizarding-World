@@ -7,9 +7,57 @@
 #include <minecraft:fog.glsl>
 #include <minecraft:dynamictransforms.glsl>
 #include <minecraft:projection.glsl>
-#include <minecraft:globals.glsl>
-#include <chroma:auto_transport.glsl>
 #include <minecraft:sample_lightmap.glsl>
+
+// SPD-BEGIN decl
+// =====================================================================
+// Stable Player Display (bradleyq, CC0) -- Minecraft 26.3 port
+//   * 部位は Position.y に載せた -1024*k のオフセットで判別する
+//       通常モデル      : head=0, right_arm=1, left_arm=2, torso=3, right_leg=4, left_leg=5
+//       分割モデルの下半分: right_forearm=6, left_forearm=7, waist=8, lower_right_leg=9, lower_left_leg=10
+//       分割モデルの上半分: right_arm=11, left_arm=12, torso=13, right_leg=14, left_leg=15
+//       (分割モデルの head は通常と同じ 0。通常/分割は同じリソースパックで共存する)
+//   * ここでは位置のオフセットを戻し、部位番号とスリム判定、元の(頭の)UV を fsh に渡すだけ。
+//     スキンUVへの付け替えは fsh の spd_map_uv で、ピクセルごとに頭のUVから行う
+//     (頂点番号に依存しないので、頂点の並びや反転の影響を受けない)
+// =====================================================================
+uniform sampler2D Sampler0;
+
+// 部位番号は 5 個ずつ 3 グループ: 1-5 = 通常 / 6-10 = 分割の下半分 / 11-15 = 分割の上半分
+#define SPD_MAXPART 15
+
+#define SPD_SPACING 1024.0
+#define SPD_MAXRANGE (0.5 * SPD_SPACING)
+#define SPD_SKINRES 64
+
+#define SPD_SLIMCHECK0 vec2(54.0 / float(SPD_SKINRES), 20.0 / float(SPD_SKINRES))
+#define SPD_SLIMCHECK1 vec2(55.0 / float(SPD_SKINRES), 20.0 / float(SPD_SKINRES))
+
+// pos を元の位置へ戻し、部位情報 (x = 部位番号, y = スリムなら 1) を作る。
+// SPD の部位でなければ何もしない (partInfo = 0)。
+void spd_apply(inout vec3 pos, out ivec2 partInfo) {
+    partInfo = ivec2(0);
+
+    // ワールドの投影(GUIではない)・64x64のプレイヤースキン・手持ち描画ではない(フォグが有効)
+    ivec2 dim = textureSize(Sampler0, 0);
+    if (!(abs(ProjMat[2][3]) > 10e-6 && dim.x == SPD_SKINRES && dim.y == SPD_SKINRES
+          && FogRenderDistanceEnd > FogRenderDistanceStart)) {
+        return;
+    }
+
+    int partId = -int((pos.y - SPD_MAXRANGE) / SPD_SPACING);
+    if (partId < 1 || partId > SPD_MAXPART) {
+        return;                      // 0 = 通常の頭 / 範囲外 = SPD の部位ではない
+    }
+
+    vec4 samp1 = textureLod(Sampler0, SPD_SLIMCHECK0, 0.0);
+    vec4 samp2 = textureLod(Sampler0, SPD_SLIMCHECK1, 0.0);
+    bool slim = samp1.a == 0.0 || (((samp1.r + samp1.g + samp1.b) == 0.0) && ((samp2.r + samp2.g + samp2.b) == 0.0) && samp1.a == 1.0 && samp2.a == 1.0);
+
+    partInfo = ivec2(partId, slim ? 1 : 0);
+    pos.y += SPD_SPACING * float(partId);
+}
+// SPD-END decl
 
 layout(location = 0) in vec3 Position;
 layout(location = 1) in vec4 Color;
@@ -48,41 +96,18 @@ layout(location = 6) out vec2 texCoord0;
 #ifdef GLINT
 layout(location = 7) out vec2 texCoordGlint;
 #endif
-
-uniform sampler2D Sampler0;
-
-// Chroma's marker data. Locations 0..7 belong to the vanilla shaders.
-layout(location = 8) out float chromaMarker;
-layout(location = 9) out vec2 chromaUV;
-layout(location = 10) out vec4 chromaEye;
-layout(location = 11) flat out vec4 chromaColor;
-layout(location = 12) flat out int chromaShape;
-layout(location = 13) flat out vec3 chromaFacing;
-layout(location = 14) flat out int chromaSlot;
-
-// Validate the complete marker code. Ordinary blue textures can share R/G,
-// especially at an atlas corner whose padding repeats one texel five times.
-bool chromaMatchSample(vec4 value, int identity) {
-    int code = int(value.b * 255.0 + 0.5);
-    return value.a >= 254.5 / 255.0 && (code & 192) == 0 &&
-           (code & 7) <= 4 && (code & 39) == identity &&
-           all(lessThan(abs(value.rg - vec2(76.0, 195.0) / 255.0), vec2(3.0 / 255.0)));
-}
-bool chromaMatchKey(vec2 uv, vec2 tx) {
-    vec4 value = textureLod(Sampler0, uv, 0.0);
-    int identity = int(value.b * 255.0 + 0.5) & 39; // Shape and header; corner varies.
-    return chromaMatchSample(value, identity) &&
-           chromaMatchSample(textureLod(Sampler0, uv + vec2(tx.x, 0.0), 0.0), identity) &&
-           chromaMatchSample(textureLod(Sampler0, uv - vec2(tx.x, 0.0), 0.0), identity) &&
-           chromaMatchSample(textureLod(Sampler0, uv + vec2(0.0, tx.y), 0.0), identity) &&
-           chromaMatchSample(textureLod(Sampler0, uv - vec2(0.0, tx.y), 0.0), identity);
-}
+layout(location = 8) flat out ivec2 spdPartInfo; // SPD: x = 部位番号 (0 = SPD の部位ではない), y = スリム
+layout(location = 9) out vec2 spdHeadUV;         // SPD: 元の(頭の)UV
 
 void main() {
-    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    vec3 pos = Position;
+    spd_apply(pos, spdPartInfo);
+    spdHeadUV = UV0;
 
-    sphericalVertexDistance = fog_spherical_distance(Position);
-    cylindricalVertexDistance = fog_cylindrical_distance(Position);
+    gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
+
+    sphericalVertexDistance = fog_spherical_distance(pos);
+    cylindricalVertexDistance = fog_cylindrical_distance(pos);
 
 #ifdef PER_FACE_LIGHTING
     vec2 light = minecraft_compute_light(Light0_Direction, Light1_Direction, Normal);
@@ -111,38 +136,4 @@ void main() {
 #ifdef GLINT
     texCoordGlint = (TextureMat * vec4(UV0, 0.0, 1.0)).xy;
 #endif
-
-    // Frame-local vertex addresses replace hand-assigned source slots.
-    chromaMarker = 0.0;
-    chromaUV = UV0;
-    chromaEye = vec4(0.0, 0.0, 0.0, 1.0);
-    chromaColor = vec4(Color.rgb, 1.0);
-    chromaShape = 0;
-    chromaFacing = vec3(0.0, 0.0, -1.0);
-    chromaSlot = 0;
-    vec2 chromaTexel = 1.0 / vec2(textureSize(Sampler0, 0));
-    // Markers carry world-camera data; orthographic inventory/GUI stays native.
-    if (ProjMat[2][3] != 0.0 && chromaMatchKey(UV0, chromaTexel)) {
-        int variant = int(textureLod(Sampler0, UV0, 0.0).b * 255.0 + 0.5);
-        int corner = (variant >> 3) & 3;
-        bool header = (variant & 32) != 0;
-        int quadFirst = gl_VertexIndex - corner;
-        chromaSlot = quadFirst / 4 + (header ? 1 : 0);
-        chromaMarker = header ? 2.0 : 1.0;
-        chromaShape = variant & 7;
-        chromaFacing = normalize((ModelViewMat * vec4(Normal, 0.0)).xyz);
-        chromaEye = vec4((ModelViewMat * vec4(Position, 1.0)).xyz, 1.0);
-        ivec2 size = ivec2(ScreenSize);
-        ivec2 origin = header ? ivec2(0, size.y - 1) : chromaAutoOrigin(chromaSlot, size);
-        vec2 extent = header ? vec2(32.0, 1.0) : vec2(4.0, 2.0);
-        vec2 pixel = vec2(origin);
-        if (corner == 0) pixel += vec2(0.0, extent.y);
-        if (corner == 2) pixel += vec2(extent.x, 0.0);
-        if (corner == 3) pixel += extent;
-        // Reverse-depth near plane: terrain must not hide the camera packet.
-        // Every header writer carries identical camera data and scan bounds.
-        gl_Position = vec4(pixel / ScreenSize * 2.0 - 1.0, 1.0, 1.0);
-        if (!header && (chromaSlot < 0 || chromaSlot >= chromaAutoCapacity(size)))
-            gl_Position = vec4(2.0, 2.0, 1.0, 1.0);
-    }
 }

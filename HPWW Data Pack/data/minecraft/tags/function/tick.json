@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["animated_java:global/data_manager/on_tick", "hpww:tick", "mcfentitymap:tick", "animated_java:global/on_tick"]
+	"values": ["animated_java:global/data_manager/on_tick", "hpww:tick", "animated_java:global/on_tick", "piertotum_locomotor:tick"]
 }

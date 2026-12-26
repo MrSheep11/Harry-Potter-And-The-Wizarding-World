@@ -617,6 +617,24 @@
 				"assets/aj/textures/blueprint/protego/protego_box.png"
 			]
 		},
+		"piertotum_locomotor:player_display": {
+			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
+			"versionedFiles": [
+				"assets/piertotum_locomotor/items/blueprint/player_display/head.json",
+				"assets/piertotum_locomotor/items/blueprint/player_display/left_arm.json",
+				"assets/piertotum_locomotor/items/blueprint/player_display/left_leg.json",
+				"assets/piertotum_locomotor/items/blueprint/player_display/right_arm.json",
+				"assets/piertotum_locomotor/items/blueprint/player_display/right_leg.json",
+				"assets/piertotum_locomotor/items/blueprint/player_display/torso.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/head.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/left_arm.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/left_leg.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/right_arm.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/right_leg.json",
+				"assets/piertotum_locomotor/models/blueprint/player_display/torso.json",
+				"assets/piertotum_locomotor/textures/blueprint/player_display/skin.png"
+			]
+		},
 		"protego": {
 			"coreFiles": ["assets/minecraft/atlases/blocks.json", "hpww.mcmeta"],
 			"versionedFiles": [
