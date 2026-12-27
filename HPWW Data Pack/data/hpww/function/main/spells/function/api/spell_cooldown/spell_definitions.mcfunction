@@ -34,7 +34,7 @@ data modify storage hpww:gobal_spell_data lumos.toggle set value {deactivate:"hp
 data modify storage hpww:gobal_spell_data disillusionment.toggle set value {deactivate:"hpww:main/spells/function/disillusionment/function/deactivate"}
 
 # Field Guide spell info. Use the text component you'd put after "tellraw @s".
-data modify storage hpww:gobal_spell_data lumos.drawer_message set value [{text:"Lumos",color:"#9fd6ff",bold:true},{text:" lights up your surroundings.",color:"white"}]
+data modify storage hpww:gobal_spell_data lumos.drawer_message set value {text:"Let there Be LIGHT!",color:"white"}
 data modify storage hpww:gobal_spell_data levioso.drawer_message set value [{text:"Levioso",color:"#ffed87",bold:true},{text:" lifts your target into the air.",color:"white"}]
 data modify storage hpww:gobal_spell_data depulso.drawer_message set value [{text:"Depulso",color:"#a187c8",bold:true},{text:" pushes your target away.",color:"white"}]
 data modify storage hpww:gobal_spell_data expelliarmus.drawer_message set value [{text:"Expelliarmus",color:"#b80101",bold:true},{text:" disarms your opponent.",color:"white"}]

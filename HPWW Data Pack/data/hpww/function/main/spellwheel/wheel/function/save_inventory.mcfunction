@@ -48,7 +48,7 @@ scoreboard players set @s spell_wheel_display_timer 0
 scoreboard players set @s spell_wheel_maintenance_timer 0
 scoreboard players set @s protego_q_lock 0
 playsound block.vault.activate master @s ~ ~ ~ 1 1
-execute at @s if score @s piertotum_locomotor.config.player_animations_enabled matches 1 unless score @s piertotum_locomotor.rig_active matches 1 run function piertotum_locomotor:private/rig/summon {animation:"walk_cycle"}
+execute at @s if score @s piertotum_locomotor.config.player_animations_enabled matches 1 unless score @s piertotum_locomotor.rig_active matches 1 run function piertotum_locomotor:private/rig/summon
 execute unless score @s HasPreset matches 1 run return run function hpww:main/spellwheel/wheel/function/first_open
 
 function hpww:main/spellwheel/wheel/function/cache/refresh_if_dirty

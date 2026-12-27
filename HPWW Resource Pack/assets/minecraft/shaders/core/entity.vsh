@@ -46,6 +46,12 @@ void spd_apply(inout vec3 pos, out ivec2 partInfo) {
     }
 
     int partId = -int((pos.y - SPD_MAXRANGE) / SPD_SPACING);
+    // Channel 16 is the attached rig's head, not a remapped limb.
+    if (partId == 16) {
+        pos.y += SPD_SPACING * 16.0;
+        partInfo.y = -1;
+        return;
+    }
     if (partId < 1 || partId > SPD_MAXPART) {
         return;                      // 0 = 通常の頭 / 範囲外 = SPD の部位ではない
     }
@@ -99,9 +105,14 @@ layout(location = 7) out vec2 texCoordGlint;
 layout(location = 8) flat out ivec2 spdPartInfo; // SPD: x = 部位番号 (0 = SPD の部位ではない), y = スリム
 layout(location = 9) out vec2 spdHeadUV;         // SPD: 元の(頭の)UV
 
+layout(location = 10) out vec3 rigPosition;
+layout(location = 11) flat out vec3 rigNormal;
+
 void main() {
     vec3 pos = Position;
     spd_apply(pos, spdPartInfo);
+    rigPosition = pos;
+    rigNormal = Normal;
     spdHeadUV = UV0;
 
     gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);

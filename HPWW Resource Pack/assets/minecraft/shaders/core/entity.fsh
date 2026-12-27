@@ -185,7 +185,23 @@ vec4 calculateFinalColor(vec4 color, vec2 skinUV, bool spdMapped) {
     return apply_fog(color, sphericalVertexDistance, cylindricalVertexDistance, FogEnvironmentalStart, FogEnvironmentalEnd, FogRenderDistanceStart, FogRenderDistanceEnd, fogColor);
 }
 
+layout(location = 10) in vec3 rigPosition;
+layout(location = 11) flat in vec3 rigNormal;
+
+// Each head face spans an 8x8 UV cell. Recover its two full edge vectors
+// from the local UV gradients, then step inward by half the face width.
+bool insideRigHead() {
+    vec2 uv = spdHeadUV * 8.0;
+    mat2 gradients = mat2(dFdx(uv), dFdy(uv));
+    if (abs(determinant(gradients)) < 1e-12) return false;
+    mat2x3 edges = mat2x3(dFdx(rigPosition), dFdy(rigPosition)) * inverse(gradients);
+    vec3 face = rigPosition + edges * (vec2(0.5) - fract(uv));
+    vec3 center = face - normalize(rigNormal) * (0.5 * length(edges[0]));
+    return dot(center, center) <= 0.6 * 0.6;
+}
+
 void main() {
+    if (spdPartInfo.y == -1 && insideRigHead()) discard;
     // SPD: 部位は頭のUVからスキンUVを求めて読む (SPD の部位でなければ texCoord0 のまま)
     vec2 skinUV;
     vec2 underUV;
