@@ -1,1 +1,1 @@
-$execute as @s at @s run function piertotum_locomotor:private/play_init {animation_name:'$(animation_name)'}
+$return run execute at @s run function piertotum_locomotor:private/play_init {animation:"$(animation)"}

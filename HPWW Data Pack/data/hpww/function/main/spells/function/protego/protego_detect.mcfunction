@@ -1,1 +1,1 @@
-execute unless items entity @s weapon.mainhand test_instance_block as @s[advancements={hpww:spells/unlocked/protego_unlocked=true}] at @s run function hpww:main/spells/function/protego/protego_start
+execute unless items entity @s weapon.mainhand test_instance_block as @s[advancements={hpww:spells/unlocked/protego_unlocked=true}] at @s run function piertotum_locomotor:at_cast_origin {function:"hpww:main/spells/function/protego/protego_start"}

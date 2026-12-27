@@ -1,0 +1,56 @@
+# With t = 2 * cross(q.xyz, v), the rotated vector is v + q.w * t + cross(q.xyz, t).
+execute store result score #qx pi.camera.work run data get storage piertotum_locomotor:camera grip_quaternion[0] 1000
+execute store result score #qy pi.camera.work run data get storage piertotum_locomotor:camera grip_quaternion[1] 1000
+execute store result score #qz pi.camera.work run data get storage piertotum_locomotor:camera grip_quaternion[2] 1000
+execute store result score #qw pi.camera.work run data get storage piertotum_locomotor:camera grip_quaternion[3] 1000
+scoreboard players operation #tx pi.camera.work = #qy pi.camera.work
+scoreboard players operation #tx pi.camera.work *= #oz pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qz pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #oy pi.camera.work
+scoreboard players operation #tx pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #tx pi.camera.work *= #two pi.camera.work
+scoreboard players operation #tx pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #ty pi.camera.work = #qz pi.camera.work
+scoreboard players operation #ty pi.camera.work *= #ox pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qx pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #oz pi.camera.work
+scoreboard players operation #ty pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #ty pi.camera.work *= #two pi.camera.work
+scoreboard players operation #ty pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #tz pi.camera.work = #qx pi.camera.work
+scoreboard players operation #tz pi.camera.work *= #oy pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qy pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #ox pi.camera.work
+scoreboard players operation #tz pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #tz pi.camera.work *= #two pi.camera.work
+scoreboard players operation #tz pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #sum pi.camera.work = #tx pi.camera.work
+scoreboard players operation #sum pi.camera.work *= #qw pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qy pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #tz pi.camera.work
+scoreboard players operation #sum pi.camera.work += #tmp pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qz pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #ty pi.camera.work
+scoreboard players operation #sum pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #sum pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #ox pi.camera.work += #sum pi.camera.work
+scoreboard players operation #sum pi.camera.work = #ty pi.camera.work
+scoreboard players operation #sum pi.camera.work *= #qw pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qz pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #tx pi.camera.work
+scoreboard players operation #sum pi.camera.work += #tmp pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qx pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #tz pi.camera.work
+scoreboard players operation #sum pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #sum pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #oy pi.camera.work += #sum pi.camera.work
+scoreboard players operation #sum pi.camera.work = #tz pi.camera.work
+scoreboard players operation #sum pi.camera.work *= #qw pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qx pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #ty pi.camera.work
+scoreboard players operation #sum pi.camera.work += #tmp pi.camera.work
+scoreboard players operation #tmp pi.camera.work = #qy pi.camera.work
+scoreboard players operation #tmp pi.camera.work *= #tx pi.camera.work
+scoreboard players operation #sum pi.camera.work -= #tmp pi.camera.work
+scoreboard players operation #sum pi.camera.work /= #unit pi.camera.work
+scoreboard players operation #oz pi.camera.work += #sum pi.camera.work

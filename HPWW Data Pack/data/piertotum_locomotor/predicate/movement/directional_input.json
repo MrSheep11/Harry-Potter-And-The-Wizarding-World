@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {"type_specific/player": {"input": {"forward": true, "backward": false}}}
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {"type_specific/player": {"input": {"forward": false, "backward": true}}}
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {"type_specific/player": {"input": {"left": true, "right": false}}}
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {"type_specific/player": {"input": {"left": false, "right": true}}}
+    }
+  ]
+}

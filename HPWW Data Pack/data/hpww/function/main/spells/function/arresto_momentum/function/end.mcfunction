@@ -1,4 +1,3 @@
-say end
 
 attribute @s gravity base reset
 attribute @s fall_damage_multiplier base reset

@@ -1,0 +1,6 @@
+{
+  "values": [
+    "piertotum_locomotor:private/animation/empty_jump_tween",
+    {"id": "piertotum_locomotor:player_display/animations/jump/tween", "required": false}
+  ]
+}

@@ -4,4 +4,4 @@ execute if score #cd.toggle cooldown_api matches 1 at @s run return run function
 
 function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"disillusionment"}
 execute if score @s cooldown_api matches 1.. at @s run return run function hpww:main/spells/function/disillusionment/disillusionment_cooldown_sfx
-return run execute at @s run function hpww:main/spells/function/disillusionment/function/activate
+return run function hpww:main/spells/function/disillusionment/function/activate

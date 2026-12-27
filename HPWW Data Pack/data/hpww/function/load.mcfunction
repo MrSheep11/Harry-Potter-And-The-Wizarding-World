@@ -190,6 +190,7 @@ scoreboard objectives add disillusionment_activated dummy
 
     #Protego
         scoreboard objectives add protego_activated dummy
+        scoreboard objectives add hpww.protego.aj_id dummy
         scoreboard players set @a protego_activated 0
         scoreboard objectives add protego_block_timer dummy
         scoreboard players set @a protego_block_timer 0
