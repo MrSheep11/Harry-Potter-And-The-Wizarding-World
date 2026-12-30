@@ -20,13 +20,7 @@
                 },
                 "lore": [
                   {
-                    "text": "The only book you'll need on your",
-                    "color": "gray",
-                    "bold": false,
-                    "italic": false
-                  },
-                  {
-                    "text": "wizarding adventure! (Not Really)",
+                    "text": "Your guide through the wizarding world. View quests, collections, and customize your spell wheel.",
                     "color": "gray",
                     "bold": false,
                     "italic": false
