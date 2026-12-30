@@ -1,5 +1,5 @@
-execute unless entity @n[type=item_display,tag=expelliarmus_disarmed_wand,tag=expelliarmus_wand_landed,distance=..3] run kill @s
-execute unless entity @n[type=item_display,tag=expelliarmus_disarmed_wand,tag=expelliarmus_wand_landed,distance=..3] run return fail
+execute unless entity @n[type=item_display,tag=expelliarmus_disarmed_wand,tag=expelliarmus_wand_landed,tag=!hpww.accio.flying,distance=..3] run kill @s
+execute unless entity @n[type=item_display,tag=expelliarmus_disarmed_wand,tag=expelliarmus_wand_landed,tag=!hpww.accio.flying,distance=..3] run return fail
 execute store result score #expelliarmus_pickup_0 spell_uuid_0 run data get entity @s interaction.player[0]
 execute store result score #expelliarmus_pickup_1 spell_uuid_1 run data get entity @s interaction.player[1]
 execute store result score #expelliarmus_pickup_2 spell_uuid_2 run data get entity @s interaction.player[2]

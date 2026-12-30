@@ -16,6 +16,13 @@
 			"function/tick"
 		],
 		"workbench.iconTheme": "mc-dp-icons",
-		"vscord.enable": true
+		"vscord.enable": true,
+		"python-envs.pythonProjects": [
+			{
+				"path": "tools/add_spell.py",
+				"envManager": "ms-python.python:venv",
+				"packageManager": "ms-python.python:pip"
+			}
+		]
 	}
 }

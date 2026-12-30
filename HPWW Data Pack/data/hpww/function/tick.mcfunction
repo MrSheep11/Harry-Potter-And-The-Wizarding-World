@@ -79,6 +79,8 @@ execute as @a[tag=new_player] run function hpww:first_join
 execute as @a[scores={basic_cast_cooldown=1..}] run scoreboard players remove @s basic_cast_cooldown 1
 
 function hpww:main/spells/function/api/spell_trails/private/tick
+execute as @e[type=minecraft:item_display,tag=hpww.accio.flash] run function hpww:main/spells/function/accio/flash_tick
+execute as @e[tag=hpww.accio.flying] at @s run function hpww:main/spells/function/accio/function/flight_tick
 
 
 function hpww:main/spells/function/levioso/function/tick

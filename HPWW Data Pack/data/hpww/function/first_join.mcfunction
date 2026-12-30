@@ -52,6 +52,7 @@ advancement grant @s only hpww:spells/unlocked/lumos_unlocked
 advancement grant @s only hpww:spells/unlocked/disillusionment_unlocked
 advancement grant @s only hpww:spells/unlocked/revelio_unlocked
 advancement grant @s only hpww:spells/unlocked/arresto_momentum_unlocked
+advancement grant @s only hpww:spells/unlocked/accio_unlocked
 
 scoreboard players set @s piertotum_locomotor.config.player_animations_enabled 1
 

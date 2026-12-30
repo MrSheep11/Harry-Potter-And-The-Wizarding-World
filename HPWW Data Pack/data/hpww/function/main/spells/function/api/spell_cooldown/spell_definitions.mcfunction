@@ -28,17 +28,25 @@ data modify storage hpww:gobal_spell_data revelio set value {Spell:"revelio",dis
 #Arresto Momentum
 data modify storage hpww:gobal_spell_data arresto_momentum set value {Spell:"arresto_momentum",display_name:"Arresto Momentum",icon_font:"arresto_momentum",Current_Key:"A100",Keys:{Active:"A100",Selected:"B100",Cooldown:{D_1:"C101",D_2:"C102",D_3:"C103",D_4:"C104",D_5:"C105",D_6:"C106",D_7:"C107",D_8:"C108",D_9:"C109",D_10:"C110",D_11:"C111",D_12:"C112",D_13:"C113",D_14:"C114",D_15:"C115",D_16:"C116",D_17:"C117",D_18:"C118",D_19:"C119",D_20:"C120",D_21:"C121",D_22:"C122",D_23:"C123",D_24:"C124",D_25:"C125",D_26:"C126"}}}
 
-data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego","depulso","expelliarmus","disillusionment","revelio","arresto_momentum"]
+#Accio
+data modify storage hpww:gobal_spell_data accio set value {Spell:"accio",display_name:"Accio",icon_font:"accio",Current_Key:"A100",Keys:{Active:"A100",Selected:"B100",Cooldown:{D_1:"C101",D_2:"C102",D_3:"C103",D_4:"C104",D_5:"C105",D_6:"C106",D_7:"C107",D_8:"C108",D_9:"C109",D_10:"C110",D_11:"C111",D_12:"C112",D_13:"C113",D_14:"C114",D_15:"C115",D_16:"C116",D_17:"C117",D_18:"C118",D_19:"C119",D_20:"C120",D_21:"C121",D_22:"C122",D_23:"C123",D_24:"C124",D_25:"C125",D_26:"C126"}}}
+
+data modify storage hpww:gobal_spell_data cooldown_registry set value ["lumos","levioso","protego","depulso","expelliarmus","disillusionment","revelio","arresto_momentum","accio"]
 # Toggle callbacks run as and at the caster after a different spell's cast is accepted.
 data modify storage hpww:gobal_spell_data lumos.toggle set value {deactivate:"hpww:main/spells/function/lumos/lumos_cooldown"}
 data modify storage hpww:gobal_spell_data disillusionment.toggle set value {deactivate:"hpww:main/spells/function/disillusionment/function/deactivate"}
 
 # Field Guide spell info. Use the text component you'd put after "tellraw @s".
-data modify storage hpww:gobal_spell_data lumos.drawer_message set value {text:"Let there Be LIGHT!",color:"white"}
-data modify storage hpww:gobal_spell_data levioso.drawer_message set value [{text:"Levioso",color:"#ffed87",bold:true},{text:" lifts your target into the air.",color:"white"}]
-data modify storage hpww:gobal_spell_data depulso.drawer_message set value [{text:"Depulso",color:"#a187c8",bold:true},{text:" pushes your target away.",color:"white"}]
-data modify storage hpww:gobal_spell_data expelliarmus.drawer_message set value [{text:"Expelliarmus",color:"#b80101",bold:true},{text:" disarms your opponent.",color:"white"}]
-data modify storage hpww:gobal_spell_data protego.drawer_message set value [{text:"Protego",color:"gold",bold:true},{text:" shields you from incoming spells, pojectiles. or attacks.",color:"white"}]
+data modify storage hpww:gobal_spell_data lumos.drawer_message set value [{text:"Let there be",color:"white",},{text:" Light", color:gold, bold:false}]
+data modify storage hpww:gobal_spell_data levioso.drawer_message set value [{text:"Levioso",color:"#ffed87",bold:true},{text:" lifts your target into the air.",color:"white", bold:false}]
+data modify storage hpww:gobal_spell_data depulso.drawer_message set value [{text:"Depulso",color:"#a187c8",bold:true},{text:" pushes your target away.",color:"white", bold:false}]
+data modify storage hpww:gobal_spell_data expelliarmus.drawer_message set value [{text:"Expelliarmus",color:"#b80101",bold:true},{text:" disarms your opponent.",color:"white", bold:false}]
+data modify storage hpww:gobal_spell_data protego.drawer_message set value [{text:"Protego",color:"gold",bold:true},{text:" shields you from incoming spells, pojectiles. or attacks.",color:"white", bold:false}]
+data modify storage hpww:gobal_spell_data revelio.drawer_message set value [{text:"Revelio",color:"#9fd6ff",bold:true},{text:" reveals all interactable entities in a small radius.",color:"white",bold:false}]
+data modify storage hpww:gobal_spell_data disillusionment.drawer_message set value [{text:"Disillusionment",color:"#9fd6ff",bold:true},{text:" makes you invisible until dissabled or another spell is used.",color:"white", bold:false}]
+data modify storage hpww:gobal_spell_data accio.drawer_message set value [{text:"Accio",color:"#a187c8",bold:true},{text:" pulls entities toward you.",color:"white",bold:false}]
+data modify storage hpww:gobal_spell_data arresto_momentum.drawer_message set value [{text:"Arresto Momentum",color:"#ffed87",bold:true},{text:" slows your fall",color:"white",bold:false}]
+
 
 # Field Guide spell drawer placements. Pages 1-5 are Damage, Control, Force,
 # Utility, and Curses. Pages 6-10 are Other 1-5. Each page has slots 1-8.
@@ -51,3 +59,4 @@ function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"lumos",pag
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"disillusionment",page:4,slot:2}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"revelio",page:4,slot:3}
 function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"arresto_momentum",page:2,slot:2}
+function hpww:main/field_guide/api/spell_wheel/register_spell {spell:"accio",page:3,slot:2}

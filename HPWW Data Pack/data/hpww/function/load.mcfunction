@@ -29,6 +29,7 @@ advancement grant @a only hpww:spells/unlocked/lumos_unlocked
 advancement grant @a only hpww:spells/unlocked/disillusionment_unlocked
 advancement grant @a only hpww:spells/unlocked/revelio_unlocked
 advancement grant @a only hpww:spells/unlocked/arresto_momentum_unlocked
+advancement grant @a only hpww:spells/unlocked/accio_unlocked
 
 
   recipe give @a hpww:field_guide
@@ -181,6 +182,8 @@ function hpww:main/spells/function/api/spell_trails/api/trail_definition_example
 scoreboard objectives add expelliarmus_wand_slot dummy
 scoreboard players set @a expelliarmus_wand_slot -1
 scoreboard objectives add expelliarmus_wand_age dummy
+scoreboard objectives add hpww.accio.owner dummy
+scoreboard objectives add hpww.accio.age dummy
 scoreboard objectives add expelliarmus_wand_spin dummy
 scoreboard objectives add expelliarmus_wand_spin_frame dummy
 
