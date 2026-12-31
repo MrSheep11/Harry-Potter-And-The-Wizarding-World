@@ -9,7 +9,6 @@ function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spel
 
 playsound minecraft:entity.breeze.shoot master @a[distance=0..25] ~ ~ ~ 1 1.1
 
-tellraw @a[distance=0..25] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Arresto Momentum!", bold:false, italic:true, color:"#ffed87"}]
 
 execute as @a[distance=0..5] run function hpww:main/spells/function/arresto_momentum/function/setup_score
 

@@ -12,6 +12,7 @@ tag @s add hpww.spells.accio.caster
 # Check if there's a block within 10 blocks in front of you
 execute anchored eyes positioned ^ ^ ^ run function #bs.raycast:run {with:{entities:true,ignored_entities:"minecraft:marker",on_targeted_entity:"function hpww:main/spells/function/accio/function/hit",max_distance:37, ignored_blocks:"#bs.hitbox:can_pass_through"}}
 
+tag @s remove hpww.spell_chat.accio_pending
 tag @s remove hpww.spells.accio.caster
 
 execute at @s run playsound minecraft:entity.wind_charge.wind_burst master @a[distance=0..25] ~ ~ ~ 1 1.1

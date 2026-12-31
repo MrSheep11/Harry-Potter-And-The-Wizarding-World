@@ -1,3 +1,6 @@
+# Upgrade legacy main wands before spell and wheel processing.
+execute as @a run function hpww:main/spellwheel/main_wand/upgrade_held_carrier
+
 # Advance gameplay cooldowns before any spell input or HUD draws.
 function hpww:main/spells/function/api/spell_cooldown/tick
 
@@ -60,8 +63,9 @@ execute as @a[scores={settings_menu_button_cooldown=1..}] run function hpww:main
 
 
 #right click detection spell wheel
-execute as @a[scores={right_click_timer=1..}] at @s run function hpww:main/spellwheel/wheel/function/pages/right_click/detect/rc_tick
-execute as @a[scores={right_click_timer=0,right_click_count=1..}] at @s run function hpww:main/spellwheel/wheel/function/pages/right_click/detect/rc_tick
+execute as @a[scores={SpellWheelStatus=1,hpww.wheel.open_use=1..}] run scoreboard players remove @s hpww.wheel.open_use 1
+execute as @a[scores={SpellWheelStatus=1,right_click_timer=1..}] at @s run function hpww:main/spellwheel/wheel/function/pages/right_click/detect/rc_tick
+execute as @a[scores={SpellWheelStatus=1,right_click_timer=0,right_click_count=1..}] at @s run function hpww:main/spellwheel/wheel/function/pages/right_click/detect/rc_tick
 
 #left click detection spell wheel
 execute as @a[scores={left_click_timer=1..}] at @s run function hpww:main/spellwheel/wheel/function/pages/left_click/detect/lc_tick

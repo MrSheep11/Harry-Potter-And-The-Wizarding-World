@@ -4,7 +4,6 @@ execute if score @s cooldown_api matches 1.. run return run function hpww:main/s
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"protego",time:2}
 scoreboard players set @s protego_activated 35
 
-tellraw @a[distance=0..15] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Protego!", bold:false, italic:true, color:aqua}]
 
 
 scoreboard players operation #previous_shield hpww.protego.aj_id = aj.last_id aj.id

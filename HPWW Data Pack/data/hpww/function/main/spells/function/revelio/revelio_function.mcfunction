@@ -1,7 +1,6 @@
 function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"revelio"}
 execute if score @s cooldown_api matches 1.. at @s run return run function hpww:main/spells/function/revelio/revelio_cooldown_sfx
 
-tellraw @a[distance=0..25] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Revelio!", bold:false, italic:true, color:"#74909f"}]
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"revelio",time:3}
 function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spell:"revelio",ticks:20}
 

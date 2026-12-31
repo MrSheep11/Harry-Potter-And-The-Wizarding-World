@@ -7,4 +7,5 @@
 
 
 
-execute if score @s SpellWheelStatus matches 1 run function hpww:main/spells/function/api/aim/private/update_player
+execute if score @s SpellWheelStatus matches 1 unless entity @s[x_rotation=-90..-30] unless entity @s[x_rotation=30..90] run return run function hpww:main/spells/function/api/aim/private/update_player
+execute if entity @s[tag=hpww.aim.outline] run function hpww:main/spells/function/api/aim/private/clear
