@@ -1,1 +1,0 @@
-particle cloud ~ ~-0.5 ~ 0.3 0 0.3 0.03 7 force @a

@@ -7,4 +7,4 @@ function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spel
 
 
 playsound minecraft:entity.evoker.cast_spell master @a[distance=0..15] ~ ~ ~
-execute as @e[distance=0.01..17] run function hpww:main/spells/function/revelio/function/reveal
+execute as @e[distance=0.01..32] run function hpww:main/spells/function/revelio/function/reveal
