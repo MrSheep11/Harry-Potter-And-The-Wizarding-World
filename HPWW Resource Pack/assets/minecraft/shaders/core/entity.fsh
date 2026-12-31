@@ -200,6 +200,7 @@ bool insideRigHead() {
     return dot(center, center) <= 0.6 * 0.6;
 }
 
+#include <hpww:aim.glsl>
 void main() {
     if (spdPartInfo.y == -1 && insideRigHead()) discard;
     // SPD: 部位は頭のUVからスキンUVを求めて読む (SPD の部位でなければ texCoord0 のまま)
@@ -273,5 +274,8 @@ void main() {
     executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
     #else
     fragColor = calculateFinalColor(color, skinUV, spdMapped);
+    #ifndef OIT
+    if (fragColor.a >= 0.999) fragColor.a = AIM_SURFACE;
+    #endif
     #endif
 }

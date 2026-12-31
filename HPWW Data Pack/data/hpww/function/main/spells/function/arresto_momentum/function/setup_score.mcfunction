@@ -1,4 +1,4 @@
-scoreboard players set @s hpww.arresto_momentum.effects_life 80
+scoreboard players set @s hpww.arresto_momentum.effects_life 40
 
 attribute @s gravity base set 0
 tp @s @s

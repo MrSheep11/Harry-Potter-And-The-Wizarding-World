@@ -14,10 +14,15 @@ layout(location = 7) flat in int lastAddress;
 layout(location = 8) flat in vec4 lightRect;
 layout(location = 0) out vec4 fragColor;
 
+#include <hpww:aim.glsl>
 void main() {
     ivec2 pixel = ivec2(gl_FragCoord.xy);
     vec4 scene = texelFetch(InSampler, pixel, 0);
-    fragColor = vec4(scene.rgb, 1.0);
+    fragColor = vec4(scene.rgb, aimTagged(scene.a, AIM_SURFACE) ? AIM_SURFACE : 1.0);
+    if (aimDataPixel(pixel) && aimTagged(scene.a, AIM_PACKET)) {
+        fragColor = scene;
+        return;
+    }
     if (lastAddress < 0) return;
 
     ivec2 size = textureSize(InSampler, 0);

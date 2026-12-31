@@ -1,8 +1,8 @@
 # Advance gameplay cooldowns before any spell input or HUD draws.
 function hpww:main/spells/function/api/spell_cooldown/tick
 
-#targeting API
-execute as @a at @s run function hpww:main/spells/function/lumos/tick
+#Aim API
+function hpww:main/spells/function/api/aim/private/tick
 
 # Wand Crafting Table
     execute as @e[type=item_display,tag=hpww.custom_block] at @s if entity @a[distance=..10,limit=1] run function hpww:main/block/as_blocks
