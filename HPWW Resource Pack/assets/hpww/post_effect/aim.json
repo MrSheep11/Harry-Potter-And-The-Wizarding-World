@@ -1,0 +1,117 @@
+{
+  "targets": {
+    "swap": {},
+    "mask": {},
+    "track": {
+      "width": 4,
+      "height": 2
+    },
+    "history": {
+      "width": 4,
+      "height": 2,
+      "persistent": true
+    }
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "hpww:post/aim_track",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "History",
+          "target": "history"
+        }
+      ],
+      "output": "track"
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "minecraft:post/blit",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "track"
+        }
+      ],
+      "output": "history",
+      "uniforms": {
+        "BlitConfig": [
+          {
+            "name": "ColorModulate",
+            "type": "vec4",
+            "value": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "hpww:post/aim_mask",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "InDepth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Track",
+          "target": "track"
+        }
+      ],
+      "output": "mask"
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "hpww:post/aim",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Mask",
+          "target": "mask"
+        }
+      ],
+      "output": "swap"
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "minecraft:post/blit",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "swap"
+        }
+      ],
+      "output": "minecraft:main",
+      "uniforms": {
+        "BlitConfig": [
+          {
+            "name": "ColorModulate",
+            "type": "vec4",
+            "value": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

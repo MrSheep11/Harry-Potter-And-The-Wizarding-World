@@ -42,6 +42,11 @@ execute unless score @s spell_wheel_tutorial_disabled matches 1 run function hpw
 
 execute unless score @s spell_wheel_tutorial_disabled matches 1 run tellraw @s ["",{click_event:{action:"run_command",command:"/trigger spell_wheel_tutorial_chat set 1"},text:"Click",extra:[{color:"green",text:" HERE "},{color:"white",text:"to learn how to use the Spell Wheel!"}]},"\n",{color:"gray",text:"(click here to disable this message..)",click_event:{action:"run_command",command:"/trigger spell_wheel_tutorial_disable set 1"},hover_event:{action:"show_text",value:["",{text:"Hide this tutorial message for you"}]}}]
 scoreboard players set @s SelectedSlot -1
+# Discard the main wand's opening click before equipping the wheel items.
+scoreboard players set @s hpww.wheel.open_use 6
+scoreboard players set @s right_click_timer 0
+scoreboard players set @s right_click_count 0
+scoreboard players reset @s right_click_advancement_cooldown
 scoreboard players set @s SpellWheelStatus 1
 scoreboard players set @s spell_wheel_display_dirty 1
 scoreboard players set @s spell_wheel_display_timer 0

@@ -1,8 +1,9 @@
 {
   "title": "The Wizarding World | Wands",
   "icon": {
-  "id": "minecraft:structure_block",
+  "id": "minecraft:music_disc_11",
   "components": {
+    "!minecraft:jukebox_playable": {},
     "minecraft:item_model": "wands:oak_wand"
   }
 },

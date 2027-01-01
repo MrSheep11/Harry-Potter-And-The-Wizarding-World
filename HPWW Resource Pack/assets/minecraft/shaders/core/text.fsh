@@ -50,6 +50,7 @@ layout(location = 4) flat in float hpwwGuiMarker;
 layout(location = 5) in vec2 hpwwGuiLocalOffset;
 #include <hpww:gui_uv.glsl>
 
+#include <hpww:aim.glsl>
 void main() {
     #ifdef IS_GRAYSCALE
     vec4 texColor = texture(Sampler0, hpwwGuiMarker > 0.5 ? hpwwGuiFlipTexCoord(texCoord0) : texCoord0).rrrr;
@@ -67,5 +68,8 @@ void main() {
     executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
     #else
     fragColor = calculateFinalColor(color);
+    #ifndef OIT
+    if (fragColor.a >= 0.999 && hpwwGuiMarker < 0.5) fragColor.a = AIM_SURFACE;
+    #endif
     #endif
 }

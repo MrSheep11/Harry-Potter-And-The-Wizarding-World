@@ -1,8 +1,6 @@
 function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"levioso"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/levioso/levioso_cooldown_sfx
 
-function hpww:main/spells/function/levioso/basic_function
-
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"levioso",time:3}
 function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spell:"levioso",ticks:20}
 

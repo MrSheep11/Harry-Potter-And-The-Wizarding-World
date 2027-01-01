@@ -130,6 +130,7 @@ advancement revoke @a only hpww:pages/rc_cooldown
         scoreboard objectives add right_click_advancement_cooldown dummy
         scoreboard players set @a right_click_advancement_cooldown 0
         scoreboard objectives add right_click_timer dummy
+        scoreboard objectives add hpww.wheel.open_use dummy
         scoreboard objectives add right_click_count dummy
         scoreboard players set @a right_click_timer 1
         scoreboard players set @a right_click_count 0

@@ -31,6 +31,7 @@ vec4 calculateFinalColor(vec4 color) {
 
 layout(location = 4) in vec3 chromaMaterialEye;
 
+#include <hpww:aim.glsl>
 void main() {
     vec4 color = texture(Sampler0, texCoord0) * vertexColor * ColorModulator;
     #ifdef ALPHA_CUTOUT
@@ -53,6 +54,7 @@ void main() {
     #endif
     if (ProjMat[2][3] != 0.0)
         fragColor.a = chromaHeightMaterialAlpha(Sampler0, texCoord0, chromaMaterialEye, transpose(mat3(ModelViewMat)));
+    if (ProjMat[2][3] != 0.0 && fragColor.a == 1.0) fragColor.a = AIM_SURFACE;
     #endif
     #endif
 }

@@ -1,8 +1,6 @@
 function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"depulso"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/depulso/depulso_cooldown_sfx
 
-function hpww:main/spells/function/depulso/start_vfx
-
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"depulso",time:2}
 function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spell:"depulso",ticks:20}
 

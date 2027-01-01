@@ -1,8 +1,6 @@
 function hpww:main/spells/function/api/spell_cooldown/begin_cast {spell:"expelliarmus"}
 execute if score @s cooldown_api matches 1.. run return run function hpww:main/spells/function/expelliarmus/expelliarmus_cooldown_sfx
 
-function hpww:main/spells/function/expelliarmus/start_vfx
-
 function hpww:main/spells/function/api/spell_cooldown/start_cooldown {spell:"expelliarmus",time:4}
 function hpww:main/spells/function/api/spell_cooldown/icons/flash_selected {spell:"expelliarmus",ticks:20}
 

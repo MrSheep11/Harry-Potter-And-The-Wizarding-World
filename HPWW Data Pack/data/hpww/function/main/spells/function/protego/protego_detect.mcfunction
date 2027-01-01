@@ -1,1 +1,1 @@
-execute unless items entity @s weapon.mainhand test_instance_block as @s[advancements={hpww:spells/unlocked/protego_unlocked=true}] at @s run function hpww:main/spells/function/protego/protego_start
+execute unless items entity @s weapon.mainhand #hpww:spell_wheel_carrier[custom_data~{cannot_be_dropped:1b}] as @s[advancements={hpww:spells/unlocked/protego_unlocked=true}] at @s run function hpww:main/spells/function/protego/protego_start

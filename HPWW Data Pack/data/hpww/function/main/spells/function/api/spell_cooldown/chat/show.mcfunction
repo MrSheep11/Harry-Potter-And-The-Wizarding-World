@@ -1,0 +1,1 @@
+$tellraw @a[distance=..$(radius)] {text:"",color:"$(color)",extra:[{text:"<",color:"white"},{selector:"@s",color:"white"},{text:"> ",color:"white"},{text:"",italic:true,extra:[{nbt:"cast.name",storage:"hpww:spell_chat",interpret:true},{text:"!"}]}]}

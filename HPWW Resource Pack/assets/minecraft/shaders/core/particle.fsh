@@ -29,7 +29,34 @@ vec4 calculateFinalColor(vec4 color) {
     return color;
 }
 
+#include <minecraft:projection.glsl>
+#include <hpww:aim.glsl>
+layout(location = 5) in vec3 aimEye;
+layout(location = 6) flat in float aimKind;
+
+vec3 aimEncode(float value) {
+    float v = clamp(value, 0.0, 1.0) * 255.0;
+    return vec3(floor(v) / 255.0, fract(v), 0.0);
+}
+
 void main() {
+#ifndef OIT
+    if (aimKind > 0.0) {
+        vec3 eye = aimEye + dFdx(aimEye) * (4.0 - gl_FragCoord.x) / dFdx(gl_FragCoord.x)
+                          + dFdy(aimEye) * (3.0 - gl_FragCoord.y) / dFdy(gl_FragCoord.y);
+        ivec2 q = ivec2(gl_FragCoord.xy) - ivec2(2);
+        int i = q.x + 4 * q.y;
+        vec3 payload = vec3(0.0);
+        if (i == 0) payload = vec3(0.25, 0.75, aimKind / 3.0);
+        else if (i <= 3) payload = aimEncode(eye[i-1] / 64.0 + 0.5);
+        else if (i == 4) payload = aimEncode(0.0625 / ProjMat[0][0] + 0.5);
+        else if (i == 5) payload = aimEncode(0.125 / ProjMat[1][1] + 0.5);
+        else if (i == 6) payload = normalize(ModelViewMat[1].xyz) * 0.5 + 0.5;
+        else payload = vec3(0.75, 0.25, 0.5);
+        fragColor = vec4(payload, AIM_PACKET);
+        return;
+    }
+#endif
     vec4 sprite = texture(Sampler0, texCoord0);
     bool dust = hpwwIsDustSprite(sprite.rgb);
     vec4 tint = vertexColor;

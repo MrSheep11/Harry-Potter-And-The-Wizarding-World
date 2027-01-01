@@ -119,6 +119,7 @@ vec4 chromaMarkerColor() {
     return chromaAutoEncode(words[local.x + local.y * 4]);
 }
 
+#include <hpww:aim.glsl>
 void main() {
 
     if (chromaMarker > 0.5) {
@@ -152,5 +153,8 @@ void main() {
     executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
     #else
     fragColor = calculateFinalColor(color);
+    #ifndef OIT
+    if (fragColor.a >= 0.999) fragColor.a = AIM_SURFACE;
+    #endif
     #endif
 }

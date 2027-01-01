@@ -14,5 +14,6 @@ execute on vehicle run return fail
 execute unless function hpww:main/spells/function/accio/function/start_flight run return fail
 
 tag @s add hpww.spells.accio.pulled_entity
-execute as @a[tag=hpww.spells.accio.caster,limit=1] at @s run tellraw @a[distance=0..25] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Accio ", bold:false, italic:true, color:"#a187c8",}, {selector:"@e[tag=hpww.spells.accio.pulled_entity, distance=..40, limit=1]", italic:true, color:gray},{text:"!", italic:true, color:gray}]
+execute as @a[tag=hpww.spells.accio.caster,tag=hpww.spell_chat.accio_pending,limit=1] at @s run tellraw @a[distance=0..25] [{"text":"<"},{"selector":"@s"},{text:">"},{text:" Accio ", bold:false, italic:true, color:"#a187c8",}, {selector:"@e[tag=hpww.spells.accio.pulled_entity, distance=..40, limit=1]", italic:true, color:gray},{text:"!", italic:true, color:gray}]
+tag @a[tag=hpww.spells.accio.caster,limit=1] remove hpww.spell_chat.accio_pending
 tag @s remove hpww.spells.accio.pulled_entity
