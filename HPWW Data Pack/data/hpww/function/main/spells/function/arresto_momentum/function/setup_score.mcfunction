@@ -4,6 +4,7 @@ attribute @s gravity base set 0
 tp @s @s
 attribute @s air_drag_modifier base set 10
 attribute @s fall_damage_multiplier base set 0
+effect give @s minecraft:slow_falling 1 0 true
 
 particle minecraft:poof ^ ^ ^ 1.0000 0 0.0000 1 0 force @a
 particle minecraft:poof ^ ^ ^ 0.9511 0 0.3090 1 0 force @a
