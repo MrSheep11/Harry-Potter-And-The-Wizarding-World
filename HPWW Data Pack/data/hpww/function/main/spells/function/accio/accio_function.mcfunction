@@ -9,7 +9,7 @@ execute anchored eyes positioned ^ ^ ^1 run summon minecraft:item_display ~ ~ ~ 
 
 tag @s add hpww.spells.accio.caster
 
-# Check if there's a block within 10 blocks in front of you
+
 execute anchored eyes positioned ^ ^ ^ run function #bs.raycast:run {with:{entities:true,ignored_entities:"minecraft:marker",on_targeted_entity:"function hpww:main/spells/function/accio/function/hit",max_distance:37, ignored_blocks:"#bs.hitbox:can_pass_through"}}
 
 tag @s remove hpww.spells.accio.caster
